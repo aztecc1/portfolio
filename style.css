@@ -506,3 +506,10 @@
   .work-pace span,.work-pace strong{color:#111}
   .work-pace p,.audience-proof figcaption{color:#444}
 }
+
+/* Phones: the three films sit in one row that swipes sideways; the next film peeks in. */
+@media screen and (max-width:760px){
+  .work-grid.work-grid-film{display:flex;gap:14px;max-width:none;margin-inline:-20px;padding-inline:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none}
+  .work-grid.work-grid-film::-webkit-scrollbar{display:none}
+  .work-card-film{flex:0 0 68%;scroll-snap-align:start}
+}
