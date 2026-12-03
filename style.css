@@ -476,3 +476,33 @@
 
 /* 360px phones: the Instagram link stays on one line beside the photo. */
 @media screen and (max-width:380px){.about-profile{gap:16px}.about-portrait{width:116px;height:145px}.about-identity .about-insta-link{gap:8px}.about-identity .about-insta-link svg{width:20px;height:20px}.about-identity .about-insta-link .insta-text strong{font-size:14px;white-space:nowrap}}
+
+/* Age range never breaks in the middle. */
+.nb{white-space:nowrap}
+
+/* Wide screens: the header lines up with the page content. */
+@media screen and (min-width:1101px){.header{width:min(1320px,calc(100% - 112px));margin:0 auto}}
+
+/* Phones: tools become compact rows and the pace cells tighten, so the page is shorter. */
+@media screen and (max-width:760px){
+  .toolkit-grid{gap:0}
+  .compact-toolkit .toolkit-grid article{padding:14px 0;background:none;border:0;border-top:1px solid #343740;border-radius:0}
+  .compact-toolkit .toolkit-grid article>p{display:none}
+  .compact-toolkit .toolkit-category{margin-bottom:8px}
+  .work-pace{margin-top:24px}
+  .work-pace>div{padding:18px 20px}
+}
+
+/* Print: light cards and no overlap beside the photo. */
+@media print{
+  .about-identity .about-insta-link{gap:6px;margin-top:8px}
+  .about-identity .about-insta-link svg{width:16px;height:16px}
+  .about-identity .about-insta-link .insta-text strong{white-space:normal;font-size:9pt;color:#111}
+  .about-identity .about-insta-link .insta-text b{display:none}
+  .about-identity .about-insta-link .insta-text small{color:#444}
+  .about-highlights .growth-highlight{background:#fff;border-color:#aaa;color:#444}
+  .about-highlights .growth-highlight strong{color:#111}
+  .work-pace>div{background:#fff;border-color:#aaa;break-inside:avoid}
+  .work-pace span,.work-pace strong{color:#111}
+  .work-pace p,.audience-proof figcaption{color:#444}
+}
