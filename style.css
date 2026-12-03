@@ -462,3 +462,17 @@
 /* Narrow phones (360px): keep the header and the profile inside the screen. */
 @media screen and (max-width:760px){.about-layout{grid-template-columns:minmax(0,1fr)}}
 @media screen and (max-width:380px){.header nav{gap:10px;font-size:11px}.header nav a{white-space:nowrap}.about-identity .about-insta-link .insta-text strong{white-space:normal}}
+
+/* Audience screenshot blends into the dark panel; the link still opens the original. */
+@media screen{.audience-proof img{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen;background:none}}
+.audience-proof figcaption{margin-top:10px;font-size:12px;color:#b9c0cc}
+
+/* One play button over each poster; the browser controls appear after it is pressed. */
+.film-play-host{position:relative}
+.film-play{position:absolute;inset:0;margin:auto;width:68px;height:68px;padding:0;border:1px solid #ffffff66;border-radius:50%;background:#101114b3;cursor:pointer;transition:background .2s,border-color .2s}
+.film-play::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-35%,-50%);border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}
+.film-play:hover,.film-play:focus-visible{background:#91beffcc;border-color:#91beff}
+@media print{.film-play{display:none}}
+
+/* 360px phones: the Instagram link stays on one line beside the photo. */
+@media screen and (max-width:380px){.about-profile{gap:16px}.about-portrait{width:116px;height:145px}.about-identity .about-insta-link{gap:8px}.about-identity .about-insta-link svg{width:20px;height:20px}.about-identity .about-insta-link .insta-text strong{font-size:14px;white-space:nowrap}}

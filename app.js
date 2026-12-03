@@ -31,3 +31,12 @@ v.addEventListener('click',()=>{if(v.paused)v.play().catch(()=>{});else v.pause(
 let visible=false;new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(visible&&!dialog.open)v.play().catch(()=>{});else v.pause();},{threshold:.5}).observe(v);
 dialog.addEventListener('close',()=>{if(visible)v.play().catch(()=>{});});
 document.querySelectorAll('[data-hero-lang]').forEach(b=>b.addEventListener('click',()=>{const l=b.dataset.heroLang;document.querySelectorAll('[data-hero-lang]').forEach(x=>{const on=x===b;x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on));});v.poster=`assets/hansel${l==='ko'?'-ko':''}.jpg`;v.src=`assets/hansel-${l}.mp4`;v.setAttribute('aria-label',`헨젤과 그레텔 ${l==='ko'?'한국어':'일본어'} 영상`);v.play().catch(()=>{});}));})();
+
+// Posters show one play button; the browser controls appear once it is pressed.
+document.querySelectorAll('main video[controls]').forEach(video=>{
+  const button=document.createElement('button');
+  button.type='button';button.className='film-play';
+  button.setAttribute('aria-label',`${video.getAttribute('aria-label')||'영상'} 재생`);
+  video.controls=false;video.parentElement.classList.add('film-play-host');video.after(button);
+  button.addEventListener('click',()=>{button.remove();video.controls=true;video.play();});
+});
