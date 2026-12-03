@@ -458,3 +458,7 @@
 .work-pace strong{display:block;font-size:clamp(28px,3vw,38px);font-weight:500;line-height:1.4;letter-spacing:-1px;color:#91beff;margin-top:6px}
 .work-pace p{font-size:14px;line-height:1.7;color:#c1c7d0;margin:4px 0 0}
 @media (max-width:900px){.work-pace{grid-template-columns:1fr;gap:12px}}
+
+/* Narrow phones (360px): keep the header and the profile inside the screen. */
+@media screen and (max-width:760px){.about-layout{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:380px){.header nav{gap:10px;font-size:11px}.header nav a{white-space:nowrap}.about-identity .about-insta-link .insta-text strong{white-space:normal}}
