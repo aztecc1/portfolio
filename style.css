@@ -513,3 +513,6 @@
   .work-grid.work-grid-film::-webkit-scrollbar{display:none}
   .work-card-film{flex:0 0 68%;scroll-snap-align:start}
 }
+
+/* One-line story note under each film title. */
+.work-card-film .work-info p{font-size:14px;line-height:1.7;color:#c1c7d0;margin:6px 0 0}
