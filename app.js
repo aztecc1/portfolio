@@ -5,7 +5,7 @@ const projects={
  museaura:{title:'MuseAura 하트팩',type:'PRODUCT FILM / AD CONCEPT',views:'광고 초안',duration:'30.7초 · 1080 × 1920 원본',description:'화장품 사업을 운영하는 지인에게 제공한 제품 광고 영상 초안입니다. 제품에 들어가는 성분을 캐릭터로 표현하고, 하나의 하트팩이 되는 과정을 이야기로 만들었습니다.',intent:'성분 소개를 친근한 캐릭터의 움직임과 결합 과정으로 전달합니다. 핑크빛 공간과 하트 모티프로 시각적인 일관성을 만들었습니다.',craft:'장면별 기준 이미지와 시작·끝 프레임을 활용한 영상 생성, 클립 재구성, 크로스페이드와 효과음 편집. 마지막 제품 장면은 실물 이미지의 확대 연출로 구성했습니다.',files:{film:'museaura.mp4'}},
  beauty:{title:'미녀와 야수',type:'STORYTELLING / VOICE DIRECTION',views:'28만 회',duration:'97.7초 JP / 85.3초 KR',description:'등장인물별 목소리와 이야기의 감정선을 조합한 AI 스토리텔링 숏폼입니다.',intent:'야수의 외형과 감정의 차이를 목소리·표정·장면으로 전달했습니다.',craft:'배역별 TTS와 연기 지시, 야수 목소리의 음높이 조정, 대본 압축 및 일본어 자막 시작 시점을 수정했습니다.',files:{ja:'beauty-ja.mp4'}},
  snowwhite:{title:'백설공주',views:'15.7만',duration:'69.0초 JP / 68.9초 KR',craft:'첫 컷을 이미지 기반 영상으로 제작하고, 왕비·거울의 목소리와 거울의 울림 효과를 구성했습니다.'},
- cinderella:{title:'신데렐라',views:'14.1만',duration:'67.9초 JP / 59.1초 KR Instagram',craft:'한국어·일본어 채택본과 한국어 YouTube판을 별도 관리했습니다. 인물별 목소리와 강조 자막을 구성했습니다.'},
+ cinderella:{title:'신데렐라',views:'15.9만',duration:'67.9초 JP / 59.1초 KR Instagram',craft:'한국어·일본어 채택본과 한국어 YouTube판을 별도 관리했습니다. 인물별 목소리와 강조 자막을 구성했습니다.'},
  mermaid:{title:'인어공주',views:'14.6만',duration:'88.9초 JP / 76.1초 KR',craft:'내레이션과 장면별 이미지를 구성하고, 한국어·일본어 버전으로 음성과 자막을 편집했습니다.'},
  sleeping1:{title:'잠자는 숲속의 공주 ①',views:'9.6만',duration:'102.1초 JP / 96.9초 KR',craft:'분량을 조정하며 대본 단축, 그림 재배치, 자막과 음량 보정을 반복했습니다.'},
  sleeping2:{title:'잠자는 숲속의 공주 ②',views:'8.9만',duration:'104.7초 JP / 98.5초 KR',craft:'장면별 효과음을 추가하고, 언어별 음성 길이에 맞춰 울음·문·말발굽 소리의 위치를 조절했습니다.'},
