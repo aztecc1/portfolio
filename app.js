@@ -7,12 +7,12 @@ const projects={
  snowwhite:{title:'백설공주',views:'15.7만',duration:'69.0초 JP / 68.9초 KR',craft:'첫 컷을 이미지 기반 영상으로 제작하고, 왕비·거울의 목소리와 거울의 울림 효과를 구성했습니다.'},
  cinderella:{title:'신데렐라',views:'15.9만',duration:'67.9초 JP / 59.1초 KR Instagram',craft:'한국어·일본어 채택본과 한국어 YouTube판을 별도 관리했습니다. 인물별 목소리와 강조 자막을 구성했습니다.'},
  mermaid:{title:'인어공주',views:'14.6만',duration:'88.9초 JP / 76.1초 KR',craft:'내레이션과 장면별 이미지를 구성하고, 한국어·일본어 버전으로 음성과 자막을 편집했습니다.'},
- sleeping1:{title:'잠자는 숲속의 공주 ①',views:'9.6만',duration:'102.1초 JP / 96.9초 KR',craft:'분량을 조정하며 대본 단축, 그림 재배치, 자막과 음량 보정을 반복했습니다.'},
- sleeping2:{title:'잠자는 숲속의 공주 ②',views:'8.9만',duration:'104.7초 JP / 98.5초 KR',craft:'장면별 효과음을 추가하고, 언어별 음성 길이에 맞춰 울음·문·말발굽 소리의 위치를 조절했습니다.'},
- peterpan:{title:'피터팬',views:'8.6만',duration:'95.1초 JP / 82.0초 KR',craft:'해설·피터·웬디의 목소리를 구분하고, 외침의 음량과 울림 및 장면 배열을 조정했습니다.'},
- pinocchio:{title:'피노키오',views:'6.2만',duration:'98.7초 JP / 92.4초 KR',craft:'일본어 음성 끊김을 재녹음하고, 자막 시각과 장면별 음악·효과음의 무음 위치를 조정했습니다.'},
- redhood:{title:'빨간 망토',views:'6.5만',duration:'89.3초 JP / 79.4초 KR',craft:'배역별 음성, 문 두드림과 심장 소리, 결말부 정적을 구성하고 일본어 자막 시각을 보정했습니다.'},
- bluebeard:{title:'푸른 수염',views:'6만',duration:'121.1초 JP / 102.8초 KR',craft:'한국어·일본어 배속과 음량을 조정하고, 일본어 자막의 쉼 전후 시점을 보정했습니다. 인물 표정과 얼굴색도 다시 다듬었습니다.'}
+ sleeping1:{title:'잠자는 숲속의 공주 ①',views:'11.3만',duration:'102.1초 JP / 96.9초 KR',craft:'분량을 조정하며 대본 단축, 그림 재배치, 자막과 음량 보정을 반복했습니다.'},
+ sleeping2:{title:'잠자는 숲속의 공주 ②',views:'10.6만',duration:'104.7초 JP / 98.5초 KR',craft:'장면별 효과음을 추가하고, 언어별 음성 길이에 맞춰 울음·문·말발굽 소리의 위치를 조절했습니다.'},
+ peterpan:{title:'피터팬',views:'11.4만',duration:'95.1초 JP / 82.0초 KR',craft:'해설·피터·웬디의 목소리를 구분하고, 외침의 음량과 울림 및 장면 배열을 조정했습니다.'},
+ pinocchio:{title:'피노키오',views:'7.5만',duration:'98.7초 JP / 92.4초 KR',craft:'일본어 음성 끊김을 재녹음하고, 자막 시각과 장면별 음악·효과음의 무음 위치를 조정했습니다.'},
+ redhood:{title:'빨간 망토',views:'7.9만',duration:'89.3초 JP / 79.4초 KR',craft:'배역별 음성, 문 두드림과 심장 소리, 결말부 정적을 구성하고 일본어 자막 시각을 보정했습니다.'},
+ bluebeard:{title:'푸른 수염',views:'7.7만',duration:'121.1초 JP / 102.8초 KR',craft:'한국어·일본어 배속과 음량을 조정하고, 일본어 자막의 쉼 전후 시점을 보정했습니다. 인물 표정과 얼굴색도 다시 다듬었습니다.'}
 };
 const dialog=document.querySelector('#project-dialog');let lastFocus=null;
 function showMedia(p,id,lang){const holder=document.querySelector('#modal-media');const old=holder.querySelector('video');if(old)old.pause();holder.replaceChildren();if(p.files){const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.poster=`assets/${id}.jpg`;video.src=`assets/${p.files[lang]}`;video.setAttribute('aria-label',`${p.title} ${lang==='ko'?'한국어':lang==='ja'?'일본어':'광고 초안'} 영상`);holder.append(video);video.addEventListener('error',()=>{const note=document.createElement('p');note.className='media-error';note.textContent='영상을 불러오지 못했습니다. 잠시 후 다시 열어주세요.';holder.append(note);},{once:true});}else{const img=document.createElement('img');img.src=`assets/${id}.jpg`;img.alt=`${p.title} 채택본 표지`;holder.append(img);}document.querySelectorAll('[data-modal-lang]').forEach(b=>{const on=b.dataset.modalLang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});}
