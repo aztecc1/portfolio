@@ -560,3 +560,11 @@
 
 /* Channel impact: two metrics only */
 .metrics{grid-template-columns:repeat(2,1fr)}
+
+/* Keyword chips: first screen and process steps */
+.about-content .about-skills{margin:22px 0 0}
+.about-skills li{color:var(--lime);border-color:#343740}
+.about-bio strong{color:var(--text);font-weight:600}
+.core-steps .step-keys{margin:0 0 14px;gap:6px}
+.core-steps .step-keys li{font-size:11px;padding:3px 8px}
+@media print{.about-skills li{color:#444;border-color:#aaa}}
