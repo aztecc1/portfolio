@@ -49,12 +49,18 @@ dialog.addEventListener('close',()=> {
 });
 
 const archive=one('.archive'), more=one('.more'), cards=[...archive.children];
-const gallery=one('#archive details');
-all('a[href="#archive"]').forEach(link=>link.addEventListener('click',()=>{gallery.open=true;}));
+const moreLabel=more.textContent;
 more.onclick=()=>{
-  gallery.open=false;
-  gallery.querySelector('summary').focus({preventScroll:true});
-  one('#archive').scrollIntoView();
+  const expanded=archive.classList.toggle('expanded');
+  more.setAttribute('aria-expanded',String(expanded));
+  more.textContent=expanded ? '접기 ↑' : moreLabel;
+  if(expanded){
+    const next=cards[8];
+    next?.focus({preventScroll:true});
+  }else{
+    one('#archive h2').focus({preventScroll:true});
+    one('#archive').scrollIntoView();
+  }
 };
 all('[data-order]').forEach(button=>button.onclick=()=>{
   const by=button.dataset.order==='popular' ? 'views' : 'index';

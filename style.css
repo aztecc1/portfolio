@@ -46,18 +46,18 @@ blockquote{margin:21px 0 11px;line-height:1.6;font-weight:600}.grid p,.pipeline 
 .age{display:grid;align-items:center;grid-template-columns:54px auto 56px;gap:7px;font:14px/2.25 Arial;color:#d1d7e2}.age div{display:flex;background:#212733;border-radius:4px;overflow:hidden}.age i{display:block;background:var(--ice);height:10px}.age span:last-child{text-align:right}
 .poll{padding-top:18px;margin-top:20px;border-top:1px solid var(--line);font-size:15px}.source{font-size:13px;color:var(--muted);margin-top:32px}
 #archive .heading{margin-bottom:14px}.sort,.playerFoot{gap:5px}.sort button,.playerFoot button{color:var(--muted)}button[aria-pressed=true]{color:#e0e7ff;background:#2a3451}
-.archive{grid-template-columns:repeat(6,1fr);gap:30px 16px;margin-top:28px}.archive a div{position:relative;overflow:hidden;aspect-ratio:9/16;border-radius:10px;background:var(--band)}.archive img{height:100%;transition:transform .4s}.archive b{display:block;line-height:1.35;margin:12px 0 3px}.archive span{font-size:14px;color:var(--muted)}.more{display:block;margin:35px auto 0;padding:11px 28px}
+.archive{grid-template-columns:repeat(4,1fr);gap:30px 16px;margin-top:28px}.archive a div{position:relative;overflow:hidden;aspect-ratio:9/16;border-radius:10px;background:var(--band)}.archive img{height:100%;transition:transform .4s}.archive b{display:block;line-height:1.35;margin:12px 0 3px}.archive span{font-size:14px;color:var(--muted)}.more{display:block;margin:35px auto 0;padding:11px 28px}
 .email{display:inline-block;color:#c8d3ec;margin-top:17px}.terms div{display:grid;grid-template-columns:120px 1fr;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.terms dt{color:var(--ice);font-weight:650}.terms dd{color:#d2d8e6}footer{padding:26px 0;font-size:13px;color:var(--muted)}
 html:has(dialog[open]){overflow:hidden}dialog{padding:0;background:#121621;border:1px solid #373f53;border-radius:14px;max-width:94vw;width:min(450px,94vw);overflow:auto;max-height:96dvh}dialog::backdrop{background:#020306e8;backdrop-filter:blur(7px)}
 .playerHead{padding:6px 14px 6px 19px}.playerHead h3{font-size:19px}.close{font-size:30px;width:40px;height:40px;line-height:1}video{display:block;width:100%;height:min(76dvh,calc(94dvh - 120px),800px);background:black;object-fit:contain}.playerFoot{padding:10px}.playerFoot a{margin-left:auto;font-size:14px;color:var(--ice);padding-right:6px}
 
 @media(max-width:1050px){
-.wrap{width:91%}.pitch{width:55%}.grid{gap:16px}.filmText{padding:16px}.info{flex-wrap:wrap;font-size:12px}.versions button{font-size:13px}.versions time{font-size:12px}.pipeline{grid-template-columns:1fr 1fr}.pipeline li:nth-child(2):after{display:none}.archive{grid-template-columns:repeat(4,1fr)}.split{gap:5%}.metrics div{padding:0 19px}.hero:after{background:linear-gradient(90deg,var(--bg) 38%,#0b0d12cc 47%,transparent 78%),linear-gradient(0deg,#0b0d12de,transparent 38%)}
+.wrap{width:91%}.pitch{width:55%}.grid{gap:16px}.filmText{padding:16px}.info{flex-wrap:wrap;font-size:12px}.versions button{font-size:13px}.versions time{font-size:12px}.pipeline{grid-template-columns:1fr 1fr}.pipeline li:nth-child(2):after{display:none}.split{gap:5%}.metrics div{padding:0 19px}.hero:after{background:linear-gradient(90deg,var(--bg) 38%,#0b0d12cc 47%,transparent 78%),linear-gradient(0deg,#0b0d12de,transparent 38%)}
 }
 @media(max-width:840px){
 .bar{height:60px}.outline{margin-left:auto;padding:6px 11px;font-size:13px}.menu{display:block;margin-left:14px;width:33px;line-height:1;font-size:23px}nav{display:none}nav.open{display:grid;position:absolute;top:100%;left:0;right:0;background:#10131b;gap:0;padding:10px 5%;border-bottom:1px solid var(--line)}nav a{padding:12px 0}
 .block{padding:58px 0}.intro{padding:46px 0 32px}.pitch{width:62%}.pitch p{font-size:15px}.forest{width:60%}.hero:after{background:linear-gradient(90deg,var(--bg) 40%,#0b0d12d9 47%,transparent 78%),linear-gradient(0deg,var(--bg),transparent 50%)}.metrics dd{font-size:25px}.metrics dt{font-size:12px}.metrics div{padding:0 13px}.heroPlay{bottom:36px}.play{width:45px}.tags{font-size:12px;gap:4px}.tags span{padding:4px 6px}
-.grid,.split,.history{grid-template-columns:1fr;gap:25px}.film{display:grid;grid-template-columns:39% 1fr}.poster{height:100%;aspect-ratio:auto}.filmText{padding:22px}.skills,.stats{grid-template-columns:1fr 1fr}.archive{grid-template-columns:repeat(3,1fr)}.stats{gap:18px;margin-bottom:30px}.split{gap:38px}
+.grid,.split,.history{grid-template-columns:1fr;gap:25px}.film{display:grid;grid-template-columns:39% 1fr}.poster{height:100%;aspect-ratio:auto}.filmText{padding:22px}.skills,.stats{grid-template-columns:1fr 1fr}.archive{grid-template-columns:repeat(2,1fr)}.stats{gap:18px;margin-bottom:30px}.split{gap:38px}
 }
 @media(max-width:640px){
 .wrap{width:89%}.brand{font-size:17px}.brand img{width:32px;height:32px}
@@ -72,13 +72,6 @@ h1{margin:175px 0 15px;font-size:clamp(34px,9.5vw,46px);text-shadow:0 1px 10px #
 }
 @media(max-width:370px){.heading{flex-wrap:wrap}.metrics dt{font-size:9px}.metrics div{padding-left:6px}.metrics div:first-child{padding:0}.playerFoot button{padding:8px}.actions{gap:12px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
-
-#archive summary{list-style:none;cursor:pointer}
-#archive summary::-webkit-details-marker{display:none}
-#archive summary h2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0}
-#archive summary small{margin-bottom:10px}
-#archive .fold{font-size:14px;letter-spacing:-.02em;font-weight:600;color:var(--ice);border:1px solid #444c5c;border-radius:8px;padding:11px 16px;white-space:nowrap}
-#archive summary:hover .fold{background:#1a202e}
-#archive details:not([open]) .fold span:last-child,#archive details[open] .fold span:first-child{display:none}
-.archive-tools{margin:25px 0 12px}
-@media(max-width:640px){#archive .fold{padding:9px 10px;font-size:13px}#archive summary h2{font-size:25px}}
+.archive:not(.expanded) > a:nth-child(n+9){display:none}
+#archive h2:focus{outline:none}
+@media(max-width:420px){#archive h2{font-size:23px}#archive .heading{gap:8px}}
