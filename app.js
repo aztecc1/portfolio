@@ -49,25 +49,16 @@ dialog.addEventListener('close',()=> {
 });
 
 const archive=one('.archive'), more=one('.more'), cards=[...archive.children];
-const phone=matchMedia('(max-width: 640px)');
-let expanded=false;
-function showArchive(){
-  const count=phone.matches ? 6 : 12;
-  [...archive.children].forEach((card,i)=>card.hidden=!expanded && i>=count);
-  more.textContent=expanded ? '접기 ↑' : '나머지 '+(cards.length-count)+'편 보기 ↓';
-  more.setAttribute('aria-expanded',String(expanded));
-}
+const gallery=one('#archive details');
+all('a[href="#archive"]').forEach(link=>link.addEventListener('click',()=>{gallery.open=true;}));
 more.onclick=()=>{
-  expanded=!expanded;
-  showArchive();
-  if (!expanded) one('#archive').scrollIntoView();
+  gallery.open=false;
+  gallery.querySelector('summary').focus({preventScroll:true});
+  one('#archive').scrollIntoView();
 };
 all('[data-order]').forEach(button=>button.onclick=()=>{
   const by=button.dataset.order==='popular' ? 'views' : 'index';
   cards.sort((a,b)=>Number(b.dataset[by])-Number(a.dataset[by]));
   archive.append(...cards);
   all('[data-order]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
-  showArchive();
 });
-phone.addEventListener('change',showArchive);
-showArchive();
