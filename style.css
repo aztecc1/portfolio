@@ -72,6 +72,8 @@ h1{margin:175px 0 15px;font-size:clamp(34px,9.5vw,46px);text-shadow:0 1px 10px #
 }
 @media(max-width:370px){.heading{flex-wrap:wrap}.metrics dt{font-size:9px}.metrics div{padding-left:6px}.metrics div:first-child{padding:0}.playerFoot button{padding:8px}.actions{gap:12px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
-.archive:not(.expanded) > a:nth-child(n+9){display:none}
+#extra-reels summary{width:fit-content;list-style:none;cursor:pointer;color:var(--ice);font-weight:600}
+#extra-reels summary::-webkit-details-marker{display:none}
+#extra-reels:not([open]) summary span:last-child,#extra-reels[open] summary span:first-child,#extra-reels button[hidden]{display:none}
 #archive h2:focus{outline:none}
 @media(max-width:420px){#archive h2{font-size:23px}#archive .heading{gap:8px}}

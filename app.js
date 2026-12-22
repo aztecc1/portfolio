@@ -48,23 +48,21 @@ dialog.addEventListener('close',()=> {
   video.load();
 });
 
-const archive=one('.archive'), more=one('.more'), cards=[...archive.children];
-const moreLabel=more.textContent;
-more.onclick=()=>{
-  const expanded=archive.classList.toggle('expanded');
-  more.setAttribute('aria-expanded',String(expanded));
-  more.textContent=expanded ? '접기 ↑' : moreLabel;
-  if(expanded){
-    const next=cards[8];
-    next?.focus({preventScroll:true});
-  }else{
-    one('#archive h2').focus({preventScroll:true});
-    one('#archive').scrollIntoView();
-  }
+// Only the overflow belongs to the disclosure, even before scripts load.
+const firstReels=one('#reels'), remaining=one('#remaining-reels');
+const extra=one('#extra-reels'), collapse=extra.querySelector('button');
+const previewCount=firstReels.childElementCount;
+const cards=[...firstReels.children,...remaining.children];
+collapse.hidden=false;
+collapse.onclick=()=>{
+  extra.open=false;
+  one('#archive h2').focus({preventScroll:true});
+  one('#archive').scrollIntoView();
 };
 all('[data-order]').forEach(button=>button.onclick=()=>{
   const by=button.dataset.order==='popular' ? 'views' : 'index';
   cards.sort((a,b)=>Number(b.dataset[by])-Number(a.dataset[by]));
-  archive.append(...cards);
+  firstReels.replaceChildren(...cards.slice(0,previewCount));
+  remaining.replaceChildren(...cards.slice(previewCount));
   all('[data-order]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
 });
